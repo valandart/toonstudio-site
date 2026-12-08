@@ -1,0 +1,127 @@
+[
+ {
+  "id": "img01",
+  "stage": 1,
+  "ar": "16:9",
+  "prompt": "A heroic sea-priestess guardian in jade and gold armour stands on the right third of the frame inside a vast sunken temple, holding a glowing teal orb. Colossal carved pillars recede into deep water haze, shafts of teal moonlight cut through from above, drifting gold motes, schools of tiny glowing fish. Foreground coral and broken gold relics frame the bottom right. The left and lower-left third stay dark and uncluttered, near-black teal, for headline space. Cinematic wide shot, low camera, strong depth, teal and gold palette on near-black."
+ },
+ {
+  "id": "img02",
+  "stage": 1,
+  "ar": "16:9",
+  "style": false,
+  "prompt": "Neutral grey-box mockup of a slot game screen, front view, perfectly centred and symmetrical. A 5-column by 3-row reel grid of identical blank rounded square cells with even gaps, inside a simple rectangular frame occupying the central 70% of the width. Below it a flat control bar with one large round button in the centre, two small round buttons on each side, and two blank rounded plaques at far left and far right. Above the grid one blank emblem plate. Flat grey shades only, no theme, no decoration, no perspective, orthographic. No text."
+ },
+ {
+  "id": "img06",
+  "stage": 1,
+  "ar": "16:9",
+  "prompt": "Six separate slot symbols arranged in a clean 3 by 2 grid with wide even spacing, each centred in its own cell, none touching or overlapping. Symbols: gold trident, jade mask, pearl in an open shell, teal crystal cluster, bronze helmet, glowing orb in a gold claw. Each is a chunky, readable object with a bold silhouette, three-quarter view, consistent top-left key light and teal rim light, soft contact glow, same scale and visual weight. Plain flat dark neutral background, no floor, no frames."
+ },
+ {
+  "id": "img08",
+  "stage": 1,
+  "ar": "9:16",
+  "prompt": "Full-body character for 2D skeletal animation: a sea-priestess guardian in jade and gold armour, standing in a relaxed A-pose, three-quarter front view, arms held slightly away from the body, legs apart, hands open with fingers visible, hair and cape hanging clear of the limbs. Every limb and armour piece clearly separated with no overlap, full figure in frame with margin on all sides. Even studio lighting with gentle teal rim light. Plain flat dark neutral background, no ground shadow."
+ },
+ {
+  "id": "img12",
+  "stage": 1,
+  "ar": "16:9",
+  "prompt": "Abstract studio visual. On the left, a loose fan of a dozen small floating art cards showing varied jade-and-gold game art fragments, slightly different in angle and size. Thin teal light threads run from every card into a single faceted crystal prism at the centre. On the right, the prism emits one clean beam that resolves into a neat row of five matching symbols in exactly the same style. Near-black background, shallow depth of field, teal glow, fine dust particles. No interface elements."
+ },
+ {
+  "id": "img13",
+  "stage": 1,
+  "ar": "1:1",
+  "prompt": "A radial burst of gold coins without markings, teal sparks, light streaks and soft glow rings exploding outward from the centre, motion-frozen, high contrast. Pure black background for additive blending, nothing else in frame."
+ },
+ {
+  "id": "img03",
+  "stage": 2,
+  "ar": "16:9",
+  "refs": [
+   "img02",
+   "img06"
+  ],
+  "prompt": "Image 1 is the layout master: reproduce its layout exactly: same 5 by 3 grid, same cell size and gaps, same frame position, same control bar with one large round centre button, four small round buttons and two blank plaques, same emblem plate. Image 2 shows the symbol set and art style to use. Theme: sunken jade temple. Reel frame carved from jade with gold inlay, cells show fifteen object symbols from the set in image 2 (trident, jade mask, pearl in shell, teal crystal, bronze helmet, glowing orb). Background behind the frame: temple pillars in deep water haze with teal light shafts. Buttons polished gold with icon-only glyphs. Blank plaques stay empty."
+ },
+ {
+  "id": "img07",
+  "stage": 2,
+  "ar": "16:9",
+  "refs": [
+   "img06"
+  ],
+  "prompt": "Keep the 3 by 2 grid, positions, scale, viewing angle and silhouette size of the reference sheet exactly. Replace each object with its forge-theme counterpart: forge hammer, ember gem, iron shield, molten crown, anvil, fire rune stone with abstract carving. Black iron, molten glow, orange rim light, same top-left key light. Plain flat dark neutral background, no frames."
+ },
+ {
+  "id": "img09",
+  "stage": 2,
+  "ar": "9:16",
+  "refs": [
+   "img08"
+  ],
+  "prompt": "Keep the pose, proportions, silhouette, camera angle and framing of the reference character exactly. Change only costume and materials: black iron and ember-lit forge armour, molten seams, orange rim light, soot-dark cape of the same shape and length. Same separation between limbs. Plain flat dark neutral background."
+ },
+ {
+  "id": "img10a",
+  "stage": 2,
+  "ar": "16:9",
+  "refs": [
+   "img01"
+  ],
+  "style": false,
+  "prompt": "Same sunken temple scene as the reference image with the character removed and the background completed naturally behind her, same light, palette and composition. Keep the dark left third. No text."
+ },
+ {
+  "id": "img10b",
+  "stage": 2,
+  "ar": "1:1",
+  "refs": [
+   "img01"
+  ],
+  "prompt": "A wordless game emblem: a gold trident crossed over a jade wave inside a round gold medallion, embossed metal, teal glow, centred on a plain flat dark background, same art style as the reference. Blank ribbon shape below with no writing."
+ },
+ {
+  "id": "img11a",
+  "stage": 2,
+  "ar": "9:16",
+  "refs": [
+   "img01"
+  ],
+  "style": false,
+  "prompt": "Recompose the reference image as a tall 9:16 vertical promo: the same sea-priestess character centred, same face, armour, orb and lighting, the temple extended upward, empty space at the top. No text."
+ },
+ {
+  "id": "img11b",
+  "stage": 2,
+  "ar": "1:1",
+  "refs": [
+   "img01"
+  ],
+  "style": false,
+  "prompt": "Recompose the reference image as a square tile: the same sea-priestess character from the waist up, glowing orb in frame, same face, armour and lighting, temple behind. No text."
+ },
+ {
+  "id": "img04",
+  "stage": 3,
+  "ar": "16:9",
+  "refs": [
+   "img03",
+   "img07"
+  ],
+  "style": false,
+  "prompt": "Image 1 is a slot game screen. Reproduce its layout EXACTLY: identical 5 by 3 reel grid, identical cell size and gaps, identical frame position and proportions, identical control bar, button count and positions, blank plaques and emblem plate. Change ONLY materials, symbols and background to the volcanic forge theme. Reel frame of black iron with glowing molten seams. Fill the 15 cells with the six forge symbols from image 2 (hammer, ember gem, iron shield, molten crown, anvil, rune stone). Background: cavern forge with lava falls, orange glow, drifting sparks and smoke. Buttons dark iron with ember-lit icon-only glyphs. Orange and crimson palette on near-black. No text, no letters."
+ },
+ {
+  "id": "img01b",
+  "stage": 3,
+  "ar": "16:9",
+  "refs": [
+   "img01",
+   "img08"
+  ],
+  "prompt": "Hero key art for a premium slot game. The sea-priestess guardian from image 2 (same face, jade and gold armour, same design) stands large on the right third, from the knees up, filling about 80% of the frame height, holding a glowing teal orb that lights her face. Behind her the sunken temple from image 1 with colossal pillars, teal moonlight shafts, drifting gold motes. The left third stays dark near-black teal and uncluttered for headline text. Cinematic, low camera, powerful, high detail."
+ }
+]
