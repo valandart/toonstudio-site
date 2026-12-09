@@ -196,6 +196,16 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 .cr>div:last-child{color:#eef3f0;background:linear-gradient(90deg,#2fd1b614,#2fd1b60a)}.cr.hd>div{font-size:15px;font-weight:500;color:#cfd9d4;padding:20px 18px}.cr.hd>div:last-child{color:var(--acc)}
 .legend{position:absolute;left:32px;bottom:64px;z-index:6;display:flex;gap:10px;flex-wrap:wrap;max-width:420px}.legend span{background:#0c1110b0;border:1px solid #ffffff22;border-radius:99px;padding:7px 13px;font-size:12px;color:#d3ded8}
 @media(max-width:900px){.stats,.rgrid,.tmpl{grid-template-columns:1fr}.stats div{border:0;padding:0 0 24px}.cr{grid-template-columns:1fr}.cr>div:first-child{padding-bottom:0}.cr.hd{display:none}.gal .ht{flex-direction:column;align-items:flex-start}.legend{display:none}}
+
+.pain .badge{display:inline-flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:9px 16px;border-radius:99px;border:1px solid #ff6b5a66;color:#ff8f80;background:#ff6b5a14;transition:.4s;align-self:flex-start;margin:6px 0}
+.pain .badge.ok{border-color:#7be8bd77;color:#7be8bd;background:#2fd1b61a}
+.pain .badge i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.pain.before .track .bar{background:linear-gradient(90deg,#4a1d18,#ff6b5a);box-shadow:0 0 30px #ff6b5a33;color:#1a0704}
+.pain.before .track .wt{color:#a8665c}
+.cr>div{font-size:16px!important;line-height:1.45}.cr.hd>div{font-size:18px!important}
+.cr>div:nth-child(2)::before,.cr>div:nth-child(3)::before{content:"✕ ";color:#ff8f80}
+.cr>div:last-child{font-weight:500}.cr>div:last-child::before{content:"✓ ";color:#7be8bd}
+.cr.hd>div::before,.cr>div:first-child::before{content:""!important}
 </style></head><body>
 <div class="grain"></div><div id="prog"></div><div id="glow"></div>
 <nav><a class="logo" href="#"><i></i>ToonStudio</a>
@@ -213,8 +223,9 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="marq"><div id="mq"><b>Style</b><i>✦</i><b>AI Image</b><i>✦</i><b>Cut out</b><i>✦</i><b>Animation Studio</b><i>✦</i><b>Spine</b><i>✦</i><b>Atlas</b><i>✦</i><b>Packaging</b><i>✦</i><b>Build</b><i>✦</i><b>Style</b><i>✦</i><b>AI Image</b><i>✦</i><b>Cut out</b><i>✦</i><b>Animation Studio</b></div></div>
 
 <section class="stats"><div class="rv"><b data-n="1–2">1–2</b><span><em>months</em> for a new title's art, brief to playable build. The traditional pipeline takes six.</span></div><div class="rv"><b>3×</b><span><em>the titles a year</em> from the same art team and the same engine.</span></div><div class="rv"><b>Days</b><span><em>not weeks</em> for a full reskin or a seasonal edition. Minutes when it runs from a template.</span></div></section>
-<section class="pin pain" id="pain"><div class="wrap" style="display:flex;flex-direction:column;flex:1;min-height:0">
+<section class="pin pain before" id="pain"><div class="wrap" style="display:flex;flex-direction:column;flex:1;min-height:0">
 <div class="sh"><div><div class="mono eb">The problem</div><h2>Every hand-off is a wait.</h2></div><p>Art goes to animation. Animation goes to a technical artist. A developer makes the build. A reskin is a handful of art decisions, and it still queues behind four desks.</p></div>
+<div class="badge" id="pbadge"><i></i><span>Before · one desk after another</span></div>
 <div class="lanes" id="lanes">
 <div class="lane"><span class="n">Art</span><div class="track"><div class="bar mono">art</div></div></div>
 <div class="lane"><span class="n">Animation</span><div class="track"><div class="wt mono">waiting for art</div><div class="bar mono">animation</div></div></div>
@@ -264,7 +275,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="form rv" id="form"><div class="h mono"><span>Guided reskin</span><span>~10 min</span></div>
 <div class="fs ok"><i>✓</i><b>Pick the template game</b><em>Jade Tide</em></div><div class="fs ok"><i>✓</i><b>Choose the theme</b><em>Ember Forge</em></div><div class="fs on"><i>3</i><b>Pick the symbol set</b><em>6 offered</em></div><div class="fs"><i>4</i><b>Approve the key art</b><em>art director</em></div><div class="fs"><i>…</i><b>Promo sizes and locales</b><em>to spec</em></div><div class="fs"><i>8</i><b>Build</b><em>playable link</em></div></div></section>
 <section class="pin promo" id="promo">
-<div class="pt"><div class="mono eb">Promo pack</div><h2>Change three pictures. Get the whole promo pack.</h2><p>Background, character, logo in. Every store, lobby and social size out, named to each spec sheet.</p></div>
+<div class="pt"><div class="mono eb">Promo pack</div><h2>Change three pictures. Get the whole promo pack.</h2><p>In: background, character, logo with the game name. Out: 7 store, lobby and social sizes, each named to its spec sheet. One button in the platform, no manual resizing.</p></div>
 <div class="cn"><div><b id="pc1">0</b><span class="mono" style="color:var(--mut)">assets</span></div><div><b>1</b><span class="mono" style="color:var(--mut)">button</span></div></div>
 <div class="pi" id="p0" style="width:520px;height:292px;margin:-146px 0 0 -260px;z-index:3"><img src="a/img01b.webp" alt=""><span class="mono">key art</span></div>
 <div class="pi p" style="width:330px;height:186px"><img src="a/img01.webp" alt=""><span class="mono">banner_1920x1080</span></div>
@@ -281,7 +292,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="bl"><div class="rv"><b>Same names, same structure.</b>Finished art lands where the placeholder was.</div><div class="rv"><b>A build for every review.</b>Producer, art director or partner opens the link and plays.</div><div class="rv"><b>Layered PSDs</b>when an artist wants to take over.</div></div>
 <div class="outs"><span>Spine</span><span>Atlases</span><span>Sprite sheets</span><span>Animated SVG</span><span>Photoshop PSD</span><span>Locales</span><span>HTML5 build at a link</span><span>Git</span><span>API</span></div></section>
 
-<section class="roles" id="roles"><div class="mono eb">Parallel work</div><h2 data-split>Everyone works in their own part. At the same time.</h2><p class="lead rv">Producers, art directors, artists and engineers share one project and one live state. Each person sees the part of the platform that is theirs. Nobody waits for a hand-off, and nothing ships without an approval.</p>
+<section class="roles" id="roles"><div class="mono eb">In the platform · parallel work</div><h2 data-split>Everyone works in the same project. At the same time.</h2><p class="lead rv">Producers, art directors, artists and engineers share one project and one live state. Each person sees the part of the platform that is theirs. Nobody waits for a hand-off, and nothing ships without an approval.</p>
 <div class="rgrid">
 <div class="rc rv"><span class="mono">Producer</span><h3>Runs the game</h3><p>Plans, tracks and runs the variations. No artist needed for a variant.</p><ul><li>Roadmaps and project tracking</li><li>Guided reskins from your published pipeline</li><li>Brief, GDD and paytable next to the assets</li></ul><div class="mini"><span class="pill"><i></i>Seasonal reskins · 4 of 6</span><span class="pill w"><i></i>Waiting for approval</span></div></div>
 <div class="rc rv"><span class="mono">Art director</span><h3>Decides the look</h3><p>Every generation is proposed. You approve it or ask for another.</p><ul><li>Approve, comment, regenerate</li><li>Every version kept, one click back</li><li>Decides what the guided form can touch</li></ul><div class="mini"><span class="pill"><i></i>Approved · symbols</span><span class="pill w"><i></i>Change requested</span></div></div>
@@ -294,7 +305,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="row"><span>Artist · animator</span><div class="tk"><i style="left:6%;width:52%"></i></div></div>
 <div class="row"><span>Engineer</span><div class="tk"><i style="left:30%;width:62%"></i></div></div>
 <p>Work overlaps instead of queueing. That is where the weeks go.</p></div></section>
-<section class="team" id="team"><div class="ht"><div class="mono eb">Team and process</div><h2 data-split>From request to go-live, in one place.</h2><p class="rv">The work, the feedback and the schedule sit next to the art. No spreadsheet on the side. No screenshots in chat.</p></div>
+<section class="team" id="team"><div class="ht"><div class="mono eb">In the platform · request to go-live</div><h2 data-split>Requests, reviews and builds live next to the art.</h2><p class="rv">The work, the feedback and the schedule sit next to the art. No spreadsheet on the side. No screenshots in chat.</p></div>
 <div class="tpin" id="tpin"><div class="track2" id="t2">
 <div class="tc"><span class="mono no">01 · Request</span><h3>Request</h3><p>Partners ask in a form: which game, what changes, by when.</p><div class="mk"><div class="fld"><span>Game</span><b>Jade Tide</b></div><div class="fld"><span>What changes</span><b>Holiday skin</b></div><div class="fld"><span>Needed by</span><b>Dec 18</b></div><div class="fld" style="background:var(--acc);color:#04120d;border:0;justify-content:center"><b style="color:#04120d">Send request</b></div></div></div>
 <div class="tc"><span class="mono no">02 · Plan</span><h3>Plan</h3><p>Your producer schedules it in Roadmaps and starts from that game's last reskin project.</p><div class="mk"><div class="gantt"><i style="width:44%"></i><i style="width:62%;margin-left:18%"></i><i style="width:38%;margin-left:44%"></i><i style="width:30%;margin-left:70%"></i></div></div></div>
@@ -359,10 +370,11 @@ wts.forEach((w,i)=>{if(w)gsap.set(w,{width:seq[i][0]+'%',opacity:0})});
 const tl=gsap.timeline({scrollTrigger:PIN('#pain','260%')});
 const cap=document.getElementById('pcap');const say=t=>()=>{cap.textContent=t};
 bars.forEach((b,i)=>{if(wts[i])tl.to(wts[i],{opacity:1,duration:.3},i);tl.to(b,{scaleX:1,duration:1,ease:'none'},i+(wts[i]?0.2:0))});
-tl.add(say('Four desks. Four queues.'),0).add(say('...and one long wait.'),3.6);
+const pb=document.getElementById('pbadge'),pain=document.getElementById('pain');const mode=ok=>()=>{pain.classList.toggle('before',!ok);pb.classList.toggle('ok',ok);pb.querySelector('span').textContent=ok?'With ToonStudio · all at once':'Before · one desk after another'};
+tl.add(mode(false),0).add(say('Four desks. Four queues.'),0).add(say('...and one long wait.'),3.6);
 tl.to(wts.filter(Boolean),{opacity:0,duration:.4},4.2);
 bars.forEach((b,i)=>tl.to(b,{left:'0%',width:'100%',duration:1.2,ease:'power3.inOut'},4.4));
-tl.add(say('On one canvas the four lanes run side by side. Same people. No queue between them.'),5.2).to({},{duration:.8});}
+tl.add(mode(true),4.4).add(say('On one canvas the four lanes run side by side. Same people. No queue between them.'),5.2).to({},{duration:.8});}
 // CANVAS
 {const st=[...document.querySelectorAll('.st')],ly=[...document.querySelectorAll('#view .layer')],vt=document.getElementById('vt');
 const names=['style','ai image','cut out','animation studio','atlas','packaging','build'];
