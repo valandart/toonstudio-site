@@ -139,7 +139,7 @@ h1 .dim{color:#ffffff66}
 .own{max-width:1500px;margin:auto;padding:150px 32px 0}
 .own h2{font-size:clamp(38px,5.6vw,88px);max-width:12ch}
 .own .lead{color:var(--mut);font-size:20px;line-height:1.45;max-width:620px;margin:22px 0 50px}
-.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.cards{grid-template-columns:1fr}}.dp{max-width:1500px;margin:0 auto;padding:10px 32px 0;color:var(--mut);font-size:16px}.dp b{font-family:'JetBrains Mono',monospace;font-weight:400;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-right:14px}
 .card{border:1px solid #232d29;border-radius:20px;padding:22px;background:linear-gradient(180deg,#0e1412,#0a0e0d);min-height:220px;position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
 .card:hover{border-color:#2fd1b666;transform:translateY(-4px)}
 .card:before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:radial-gradient(120% 60% at 0 0,#2fd1b61a,#0000 60%)}
@@ -223,6 +223,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="marq"><div id="mq"><b>Your own style</b><i>✦</i><b>Prompt to symbol</b><i>✦</i><b>Background gone in a click</b><i>✦</i><b>Animated in minutes</b><i>✦</i><b>Reskin in a day</b><i>✦</i><b>Every promo size</b><i>✦</i><b>A playable build</b><i>✦</i><b>Your own style</b><i>✦</i><b>Prompt to symbol</b><i>✦</i><b>Background gone in a click</b><i>✦</i><b>Animated in minutes</b><i>✦</i><b>Reskin in a day</b><i>✦</i><b>Every promo size</b><i>✦</i><b>A playable build</b></div></div>
 
 <section class="stats"><div class="rv"><b data-n="1–2">1–2</b><span><em>months</em> for a new title's art, brief to playable build. The traditional pipeline takes six.</span></div><div class="rv"><b>3×</b><span><em>the titles a year</em> from the same art team and the same engine.</span></div><div class="rv"><b>Days</b><span><em>not weeks</em> for a full reskin or a seasonal edition. Minutes when it runs from a template.</span></div></section>
+<p class="dp rv"><b>In daily production</b> Running a licensed slot studio's art pipeline: reskins, variants and new titles.</p>
 <section class="pin pain before" id="pain"><div class="wrap" style="display:flex;flex-direction:column;flex:1;min-height:0">
 <div class="sh"><div><div class="mono eb">The problem</div><h2>Every hand-off is a wait.</h2></div><p>Art goes to animation. Animation goes to a technical artist. A developer makes the build. A reskin is a handful of art decisions, and it still queues behind four desks.</p></div>
 <div class="badge" id="pbadge"><i></i><span>Before · one desk after another</span></div>
@@ -241,7 +242,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="st"><h3><em>02</em>AI Image</h3><p>Symbols, characters and backgrounds in that look. Every picture keeps its revisions; your art director approves or regenerates.</p></div>
 <div class="st"><h3><em>03</em>Cut out</h3><p>Approved art becomes layers and parts ready to animate, from your PSD or by selecting parts on the picture.</p></div>
 <div class="st"><h3><em>04</em>Animation Studio</h3><p>Motion from a preset library, tuned on a timeline, exported as Spine.</p></div>
-<div class="st"><h3><em>05</em>Atlas</h3><p>Work large. Atlases are repacked to the sizes the game needs, with a mobile variant.</p></div>
+<div class="st"><h3><em>05</em>Atlas</h3><p>Work large. Atlases are repacked to the sizes the game needs, with a mobile variant. Smaller textures out than in: less memory on every device.</p></div>
 <div class="st"><h3><em>06</em>Packaging</h3><p>Art, animation and sound drop into your game's template under the names your engine expects.</p></div>
 <div class="st"><h3><em>07</em>Build</h3><p>One button. The game is playable at a link in under a minute.</p></div></div>
 <div class="view" id="view"><div class="tb"><i></i><i></i><i></i><span class="mono" id="vt" style="margin-left:10px">canvas</span></div>
@@ -260,7 +261,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="sh"><div><div class="mono eb">Animation Studio</div><h2>Symbol animation in minutes. Reused on every reskin.</h2></div><p>An animation editor inside the platform, built for slot symbols and exported as Spine. Start from a preset, tune it on the timeline, see it play. Swap the picture and the same motion runs on the new art.</p></div>
 <div class="body"><div class="ed" id="ed"><div class="tb"><i></i><i></i><i></i><span class="mono" style="margin-left:10px">Animation Studio</span></div><video muted loop playsinline autoplay preload="auto" poster="v/spine-frame-outputs.webp" src="v/spine-frame-outputs.mp4"></video><img class="float" id="fl" src="a/img08c.webp" alt=""></div>
 <div class="alist" id="alist"><div class="on"><b>Presets by moment</b><span>Idle, land, win, anticipation, big win, bonus.</span></div><div><b>Skeletons and particles in one scene</b><span>Edit them side by side and see the result as it will play.</span></div><div><b>A whole symbol set at once</b><span>One motion, applied across the set.</span></div><div><b>Your existing Spine files</b><span>Upload a rig and put new art on the same bones and timing.</span></div><div><b>Export to Spine 4.2</b><span>With paths down to 3.8 for older runtimes.</span></div></div></div>
-<div class="foot">Character acting and hero moments stay with your animators. The repetitive part leaves their desk.</div></div></section>
+<div class="foot">Character acting and hero moments stay with your animators. The repetitive part leaves their desk. Rig once: every new skin after that needs an artist, not an animator.</div></div></section>
 
 <section class="pin reskin rk" id="reskin">
 <div class="gm"><img src="a/img03.webp" alt=""><img class="r2" src="a/img04.webp" alt=""></div>
@@ -284,7 +285,7 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="pi p" style="width:150px;height:267px"><img src="a/img11a.webp" alt=""><span class="mono">story_1080x1920</span></div>
 <div class="pi p" style="width:190px;height:190px"><img src="a/img11b.webp" alt=""><span class="mono">tile_1080</span></div>
 <div class="pi p" style="width:110px;height:110px"><img src="a/img10b.webp" alt=""><span class="mono">icon_300</span></div>
-<div class="legend"><span>App stores</span><span>Operator lobbies</span><span>Social</span><span>Animated SVG</span></div><div class="pl">Named and sized to spec. Nobody crops thirty images by hand again.</div></section>
+<div class="legend"><span>App stores</span><span>Operator lobbies</span><span>Social</span><span>Animated SVG</span></div><div class="pl">Named and sized to spec. Nobody crops thirty images by hand again. New key art on Monday morning, and every store and operator asset is current before the stand-up.</div></section>
 
 <section class="build" id="build"><div class="mono eb">Package and build</div>
 <h2 data-split>Out comes a build. Not a folder.</h2><p class="sub rv">The output is the package your engine reads and a playable game at a link. The person with the opinion makes the change and sees it in the game.</p>
@@ -322,11 +323,12 @@ footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;paddin
 <div class="cr"><div>Animation</div><div>None. Flat images</div><div>File names for your animator</div><div>Your rigs reskinned, stills match by construction</div></div>
 <div class="cr"><div>Marketing pack</div><div>Batches of ad creatives</div><div>A pack, once</div><div>Every size, current whenever key art changes</div></div>
 <div class="cr"><div>The game</div><div>Yours to assemble afterwards</div><div>Theirs, with your art on it</div><div>Yours, end to end</div></div></div></section>
-<section class="own" id="own"><div class="mono eb">Ownership</div><h2 data-split>Your art. Your rigs. Your game.</h2><p class="lead rv">You own everything you make here: artwork, animations, packages and styles. ToonStudio keeps no rights and takes no royalties.</p>
-<div class="cards"><div class="card rv"><i></i><b>Private by default</b><span>Nothing you upload or make is visible to another studio.</span></div><div class="card rv"><i></i><b>No training on your work</b><span>Your work is not used to train models. Your styles stay inside your organisation.</span></div><div class="card rv"><i></i><b>People decide</b><span>Every generation is proposed, then approved or regenerated by your art director.</span></div><div class="card rv"><i></i><b>Hosted in the EU</b><span>Data centres in France.</span></div><div class="card rv"><i></i><b>Traceable exports</b><span>Each exported file carries a delivery ID.</span></div></div>
+<section class="own" id="own"><div class="mono eb">Ownership and control</div><h2 data-split>Your art. Your rigs. Your game.</h2><p class="lead rv">You own everything you make here: artwork, animations, packages and styles. ToonStudio keeps no rights and takes no royalties.</p>
+<div class="cards"><div class="card rv"><i></i><b>Private by default</b><span>Nothing you upload or make is visible to another studio.</span></div><div class="card rv"><i></i><b>No training on your work</b><span>Your work is not used to train models. Your styles stay inside your organisation.</span></div><div class="card rv"><i></i><b>People decide</b><span>Every generation is proposed, then approved or regenerated by your art director.</span></div><div class="card rv"><i></i><b>Hosted in the EU</b><span>Data centres in France.</span></div><div class="card rv"><i></i><b>Traceable exports</b><span>Each exported file carries a delivery ID.</span></div><div class="card rv"><i></i><b>A library that finds by picture</b><span>Assets stored once, searched by what is in the image, governed by a tag scheme you control.</span></div><div class="card rv"><i></i><b>History that branches</b><span>Like art direction really does. Every version kept, a dropped direction is one click away.</span></div><div class="card rv"><i></i><b>Live with the team</b><span>Several people in the same project at once, with real-time collaboration.</span></div></div>
 <p class="line rv">AI is one capability inside it. It is not the point of it.</p></section>
 
 <section class="faq" id="faq"><h2 data-split>Before the call</h2>
+<details class="rv"><summary>Do we own everything that comes out of it?</summary><p>Yes. Artwork, rigs, packages and trained styles are yours to use, modify, publish and sell. ToonStudio keeps no rights, takes no royalties, and nothing you make is visible to another studio.</p></details>
 <details class="rv"><summary>Is this only for slot games?</summary><p>No. Slots are here because art volume peaks there. The same pipeline fits any game with skins, seasons or sequels.</p></details>
 <details class="rv"><summary>Will it match our house style?</summary><p>The look is learned from your own references and held across every asset. Your art director judges the result like work from any artist.</p></details>
 <details class="rv"><summary>We animate in Spine. What happens to our rigs?</summary><p>They stay intact. Skeleton, skin and animation names do not change. Only the artwork does.</p></details>
